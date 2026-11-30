@@ -40,13 +40,6 @@ To run the application:
 1. Compile the source code (`CPP.cpp`) in your C++ compiler.
 2. Execute the compiled executable in your command prompt/console.
 
-## Here's a small video, showing some of the features of CPP:-
-
-
-
-https://github.com/adroit-anuj/Chat_App-CPP-/assets/134070793/4a159933-380e-47a3-a5a6-95dd05f993b5
-
-
 ## Future Improvements
 
 - **Enhanced User Interface**: Implementing a graphical user interface (GUI) for better user interaction.
